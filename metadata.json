@@ -1,0 +1,6 @@
+{
+  "name": "KubeMini Cluster Simulator",
+  "description": "An interactive Mini-Kubernetes deployment system and dashboard. Simulate container orchestration, real-time node scaling, health probes, rolling updates, RBAC, and execute kubectl CLI commands with server-side AI log analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
