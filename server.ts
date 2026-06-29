@@ -9,7 +9,7 @@ import {
 const app = express();
 app.use(express.json());
 
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // Initialize Gemini SDK with safety checks
 const geminiApiKey = process.env.GEMINI_API_KEY;
